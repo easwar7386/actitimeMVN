@@ -2,6 +2,7 @@
 <suite name="Suite">
   <test thread-count="5" name="Test">
     <classes>
+      <class name="Testscripts.modifycustomer"/>
       <class name="Testscripts.Createcustomer"/>
     </classes>
   </test> 

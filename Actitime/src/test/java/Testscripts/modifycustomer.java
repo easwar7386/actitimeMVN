@@ -3,12 +3,12 @@ package Testscripts;
 import org.testng.Reporter;
 import org.testng.annotations.Test;
 
-public class taskmodule {
+public class modifycustomer {
 
 	@Test
 	public void task()
 	{
-		Reporter.log("task created",true);
+		Reporter.log("modify customer",true);
 		
 	}
 }
